@@ -1,0 +1,941 @@
+{
+ "data_Breast Cancer": {
+  "rows": 569,
+  "features": 30,
+  "missing": 0,
+  "duplicates": 0,
+  "class counts": {
+   "malignant": 212,
+   "benign": 357
+  },
+  "train rows": 398,
+  "test rows": 171,
+  "smallest range": [
+   "fractal dimension error",
+   0.0289
+  ],
+  "largest range": [
+   "worst area",
+   4068.8
+  ]
+ },
+ "data_Wine": {
+  "rows": 178,
+  "features": 13,
+  "missing": 0,
+  "duplicates": 0,
+  "class counts": {
+   "cultivar 1": 59,
+   "cultivar 2": 71,
+   "cultivar 3": 48
+  },
+  "train rows": 124,
+  "test rows": 54,
+  "smallest range": [
+   "nonflavanoid_phenols",
+   0.53
+  ],
+  "largest range": [
+   "proline",
+   1402.0
+  ]
+ },
+ "knn_baseline": {
+  "Breast Cancer": {
+   "test error (raw, k=5)": 0.07602339181286555,
+   "test accuracy": 0.9239766081871345
+  },
+  "Wine": {
+   "test error (raw, k=5)": 0.2777777777777778,
+   "test accuracy": 0.7222222222222222
+  }
+ },
+ "knn_k_Breast Cancer": {
+  "raw": {
+   "error at k=1": 0.076,
+   "error at k=5": 0.076,
+   "best test error": 0.0585,
+   "k of best": 9.0,
+   "error at k=30": 0.0819
+  },
+  "standardised": {
+   "error at k=1": 0.0409,
+   "error at k=5": 0.0409,
+   "best test error": 0.0234,
+   "k of best": 12.0,
+   "error at k=30": 0.0585
+  },
+  "min-max normalised": {
+   "error at k=1": 0.0468,
+   "error at k=5": 0.0292,
+   "best test error": 0.0234,
+   "k of best": 6.0,
+   "error at k=30": 0.0526
+  }
+ },
+ "knn_k_curve_Breast Cancer": {
+  "1": {
+   "train error, raw": 0.0,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0,
+   "test error, standardised": 0.0409,
+   "train error, min-max normalised": 0.0,
+   "test error, min-max normalised": 0.0468
+  },
+  "2": {
+   "train error, raw": 0.0276,
+   "test error, raw": 0.0877,
+   "train error, standardised": 0.0226,
+   "test error, standardised": 0.0409,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0702
+  },
+  "3": {
+   "train error, raw": 0.0452,
+   "test error, raw": 0.0819,
+   "train error, standardised": 0.0276,
+   "test error, standardised": 0.0468,
+   "train error, min-max normalised": 0.0226,
+   "test error, min-max normalised": 0.0351
+  },
+  "4": {
+   "train error, raw": 0.0503,
+   "test error, raw": 0.0877,
+   "train error, standardised": 0.0176,
+   "test error, standardised": 0.0468,
+   "train error, min-max normalised": 0.0201,
+   "test error, min-max normalised": 0.0292
+  },
+  "5": {
+   "train error, raw": 0.0503,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0276,
+   "test error, standardised": 0.0409,
+   "train error, min-max normalised": 0.0226,
+   "test error, min-max normalised": 0.0292
+  },
+  "6": {
+   "train error, raw": 0.0452,
+   "test error, raw": 0.0819,
+   "train error, standardised": 0.0276,
+   "test error, standardised": 0.0409,
+   "train error, min-max normalised": 0.0251,
+   "test error, min-max normalised": 0.0234
+  },
+  "7": {
+   "train error, raw": 0.0528,
+   "test error, raw": 0.0702,
+   "train error, standardised": 0.0276,
+   "test error, standardised": 0.0351,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0351
+  },
+  "8": {
+   "train error, raw": 0.0503,
+   "test error, raw": 0.0702,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0409,
+   "train error, min-max normalised": 0.0251,
+   "test error, min-max normalised": 0.0292
+  },
+  "9": {
+   "train error, raw": 0.0578,
+   "test error, raw": 0.0585,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0351,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0351
+  },
+  "10": {
+   "train error, raw": 0.0553,
+   "test error, raw": 0.0643,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0351,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0351
+  },
+  "11": {
+   "train error, raw": 0.0578,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0276,
+   "test error, standardised": 0.0351,
+   "train error, min-max normalised": 0.0251,
+   "test error, min-max normalised": 0.0292
+  },
+  "12": {
+   "train error, raw": 0.0578,
+   "test error, raw": 0.0643,
+   "train error, standardised": 0.0327,
+   "test error, standardised": 0.0234,
+   "train error, min-max normalised": 0.0251,
+   "test error, min-max normalised": 0.0292
+  },
+  "13": {
+   "train error, raw": 0.0578,
+   "test error, raw": 0.0585,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0409,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0292
+  },
+  "14": {
+   "train error, raw": 0.0553,
+   "test error, raw": 0.0585,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0292,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0234
+  },
+  "15": {
+   "train error, raw": 0.0578,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0409,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0468
+  },
+  "16": {
+   "train error, raw": 0.0603,
+   "test error, raw": 0.0643,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0351,
+   "train error, min-max normalised": 0.0327,
+   "test error, min-max normalised": 0.0292
+  },
+  "17": {
+   "train error, raw": 0.0653,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0327,
+   "test error, standardised": 0.0468,
+   "train error, min-max normalised": 0.0302,
+   "test error, min-max normalised": 0.0526
+  },
+  "18": {
+   "train error, raw": 0.0628,
+   "test error, raw": 0.0643,
+   "train error, standardised": 0.0302,
+   "test error, standardised": 0.0468,
+   "train error, min-max normalised": 0.0276,
+   "test error, min-max normalised": 0.0409
+  },
+  "19": {
+   "train error, raw": 0.0653,
+   "test error, raw": 0.0702,
+   "train error, standardised": 0.0352,
+   "test error, standardised": 0.0526,
+   "train error, min-max normalised": 0.0302,
+   "test error, min-max normalised": 0.0468
+  },
+  "20": {
+   "train error, raw": 0.0603,
+   "test error, raw": 0.0702,
+   "train error, standardised": 0.0377,
+   "test error, standardised": 0.0585,
+   "train error, min-max normalised": 0.0327,
+   "test error, min-max normalised": 0.0409
+  },
+  "21": {
+   "train error, raw": 0.0628,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0377,
+   "test error, standardised": 0.0526,
+   "train error, min-max normalised": 0.0352,
+   "test error, min-max normalised": 0.0468
+  },
+  "22": {
+   "train error, raw": 0.0628,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0377,
+   "test error, standardised": 0.0526,
+   "train error, min-max normalised": 0.0302,
+   "test error, min-max normalised": 0.0468
+  },
+  "23": {
+   "train error, raw": 0.0653,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0327,
+   "test error, standardised": 0.0526,
+   "train error, min-max normalised": 0.0302,
+   "test error, min-max normalised": 0.0526
+  },
+  "24": {
+   "train error, raw": 0.0653,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0327,
+   "test error, standardised": 0.0526,
+   "train error, min-max normalised": 0.0302,
+   "test error, min-max normalised": 0.0526
+  },
+  "25": {
+   "train error, raw": 0.0704,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0327,
+   "test error, standardised": 0.0526,
+   "train error, min-max normalised": 0.0377,
+   "test error, min-max normalised": 0.0468
+  },
+  "26": {
+   "train error, raw": 0.0653,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0352,
+   "test error, standardised": 0.0585,
+   "train error, min-max normalised": 0.0327,
+   "test error, min-max normalised": 0.0585
+  },
+  "27": {
+   "train error, raw": 0.0704,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0352,
+   "test error, standardised": 0.0585,
+   "train error, min-max normalised": 0.0327,
+   "test error, min-max normalised": 0.0526
+  },
+  "28": {
+   "train error, raw": 0.0678,
+   "test error, raw": 0.076,
+   "train error, standardised": 0.0352,
+   "test error, standardised": 0.0585,
+   "train error, min-max normalised": 0.0327,
+   "test error, min-max normalised": 0.0585
+  },
+  "29": {
+   "train error, raw": 0.0678,
+   "test error, raw": 0.0819,
+   "train error, standardised": 0.0402,
+   "test error, standardised": 0.0585,
+   "train error, min-max normalised": 0.0352,
+   "test error, min-max normalised": 0.0526
+  },
+  "30": {
+   "train error, raw": 0.0678,
+   "test error, raw": 0.0819,
+   "train error, standardised": 0.0377,
+   "test error, standardised": 0.0585,
+   "train error, min-max normalised": 0.0377,
+   "test error, min-max normalised": 0.0526
+  }
+ },
+ "knn_k_Wine": {
+  "raw": {
+   "error at k=1": 0.2963,
+   "error at k=5": 0.2778,
+   "best test error": 0.2593,
+   "k of best": 7.0,
+   "error at k=30": 0.3148
+  },
+  "standardised": {
+   "error at k=1": 0.037,
+   "error at k=5": 0.0556,
+   "best test error": 0.0,
+   "k of best": 21.0,
+   "error at k=30": 0.0185
+  },
+  "min-max normalised": {
+   "error at k=1": 0.037,
+   "error at k=5": 0.037,
+   "best test error": 0.0,
+   "k of best": 17.0,
+   "error at k=30": 0.037
+  }
+ },
+ "knn_k_curve_Wine": {
+  "1": {
+   "train error, raw": 0.0,
+   "test error, raw": 0.2963,
+   "train error, standardised": 0.0,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0,
+   "test error, min-max normalised": 0.037
+  },
+  "2": {
+   "train error, raw": 0.1532,
+   "test error, raw": 0.3333,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0741,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0556
+  },
+  "3": {
+   "train error, raw": 0.1452,
+   "test error, raw": 0.3148,
+   "train error, standardised": 0.0161,
+   "test error, standardised": 0.0556,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.0556
+  },
+  "4": {
+   "train error, raw": 0.1774,
+   "test error, raw": 0.3519,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0556,
+   "train error, min-max normalised": 0.0161,
+   "test error, min-max normalised": 0.0556
+  },
+  "5": {
+   "train error, raw": 0.1935,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0161,
+   "test error, standardised": 0.0556,
+   "train error, min-max normalised": 0.0161,
+   "test error, min-max normalised": 0.037
+  },
+  "6": {
+   "train error, raw": 0.2097,
+   "test error, raw": 0.3148,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0556,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.0556
+  },
+  "7": {
+   "train error, raw": 0.2258,
+   "test error, raw": 0.2593,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0556,
+   "train error, min-max normalised": 0.0161,
+   "test error, min-max normalised": 0.0556
+  },
+  "8": {
+   "train error, raw": 0.2258,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.037
+  },
+  "9": {
+   "train error, raw": 0.2258,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.0741
+  },
+  "10": {
+   "train error, raw": 0.2581,
+   "test error, raw": 0.2593,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.037
+  },
+  "11": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0556
+  },
+  "12": {
+   "train error, raw": 0.2742,
+   "test error, raw": 0.2963,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0185
+  },
+  "13": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0185
+  },
+  "14": {
+   "train error, raw": 0.2984,
+   "test error, raw": 0.2963,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0185
+  },
+  "15": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0185
+  },
+  "16": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0185
+  },
+  "17": {
+   "train error, raw": 0.2742,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.0
+  },
+  "18": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.0185
+  },
+  "19": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.037
+  },
+  "20": {
+   "train error, raw": 0.2742,
+   "test error, raw": 0.2963,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.037
+  },
+  "21": {
+   "train error, raw": 0.2742,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.037
+  },
+  "22": {
+   "train error, raw": 0.2823,
+   "test error, raw": 0.2963,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.0556
+  },
+  "23": {
+   "train error, raw": 0.2742,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.037
+  },
+  "24": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.2778,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.037,
+   "train error, min-max normalised": 0.0242,
+   "test error, min-max normalised": 0.0556
+  },
+  "25": {
+   "train error, raw": 0.2581,
+   "test error, raw": 0.2593,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.037
+  },
+  "26": {
+   "train error, raw": 0.25,
+   "test error, raw": 0.3148,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0403,
+   "test error, min-max normalised": 0.037
+  },
+  "27": {
+   "train error, raw": 0.2581,
+   "test error, raw": 0.2963,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.037
+  },
+  "28": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.3148,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.037
+  },
+  "29": {
+   "train error, raw": 0.2581,
+   "test error, raw": 0.3148,
+   "train error, standardised": 0.0323,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0323,
+   "test error, min-max normalised": 0.037
+  },
+  "30": {
+   "train error, raw": 0.2661,
+   "test error, raw": 0.3148,
+   "train error, standardised": 0.0242,
+   "test error, standardised": 0.0185,
+   "train error, min-max normalised": 0.0403,
+   "test error, min-max normalised": 0.037
+  }
+ },
+ "knn_var_share_Breast Cancer": {
+  "top feature": "worst area",
+  "share of total variance (%)": 72.91
+ },
+ "knn_var_share_Wine": {
+  "top feature": "proline",
+  "share of total variance (%)": 99.73
+ },
+ "knn_pca_svd": {
+  "Breast Cancer|1": {
+   "variance kept by PCA (%)": 45.2,
+   "PCA error": 0.0877,
+   "SVD error": 0.0936,
+   "PCA on raw data error": 0.0994,
+   "all features, standardised": 0.0409
+  },
+  "Breast Cancer|2": {
+   "variance kept by PCA (%)": 64.8,
+   "PCA error": 0.0585,
+   "SVD error": 0.0702,
+   "PCA on raw data error": 0.076,
+   "all features, standardised": 0.0409
+  },
+  "Breast Cancer|3": {
+   "variance kept by PCA (%)": 73.7,
+   "PCA error": 0.0643,
+   "SVD error": 0.0351,
+   "PCA on raw data error": 0.076,
+   "all features, standardised": 0.0409
+  },
+  "Breast Cancer|5": {
+   "variance kept by PCA (%)": 85.8,
+   "PCA error": 0.0526,
+   "SVD error": 0.0409,
+   "PCA on raw data error": 0.076,
+   "all features, standardised": 0.0409
+  },
+  "Breast Cancer|10": {
+   "variance kept by PCA (%)": 95.6,
+   "PCA error": 0.0468,
+   "SVD error": 0.0292,
+   "PCA on raw data error": 0.076,
+   "all features, standardised": 0.0409
+  },
+  "Wine|1": {
+   "variance kept by PCA (%)": 35.7,
+   "PCA error": 0.1296,
+   "SVD error": 0.2593,
+   "PCA on raw data error": 0.3519,
+   "all features, standardised": 0.0556
+  },
+  "Wine|2": {
+   "variance kept by PCA (%)": 54.9,
+   "PCA error": 0.0556,
+   "SVD error": 0.1111,
+   "PCA on raw data error": 0.2778,
+   "all features, standardised": 0.0556
+  },
+  "Wine|3": {
+   "variance kept by PCA (%)": 65.9,
+   "PCA error": 0.0,
+   "SVD error": 0.0185,
+   "PCA on raw data error": 0.2963,
+   "all features, standardised": 0.0556
+  },
+  "Wine|5": {
+   "variance kept by PCA (%)": 80.2,
+   "PCA error": 0.0185,
+   "SVD error": 0.0185,
+   "PCA on raw data error": 0.2778,
+   "all features, standardised": 0.0556
+  },
+  "Wine|10": {
+   "variance kept by PCA (%)": 96.5,
+   "PCA error": 0.0556,
+   "SVD error": 0.037,
+   "PCA on raw data error": 0.2778,
+   "all features, standardised": 0.0556
+  }
+ },
+ "pca_equals_svd_on_centred_data": true,
+ "knn_cv": {
+  "Breast Cancer|5-fold": {
+   "chosen k": 6,
+   "CV error at chosen k": 0.0251,
+   "test error at chosen k": 0.0409,
+   "models trained per k": 5,
+   "time for 30 values of k (s)": 2.4349
+  },
+  "Breast Cancer|10-fold": {
+   "chosen k": 6,
+   "CV error at chosen k": 0.0277,
+   "test error at chosen k": 0.0409,
+   "models trained per k": 10,
+   "time for 30 values of k (s)": 4.6586
+  },
+  "Breast Cancer|LOOCV": {
+   "chosen k": 3,
+   "CV error at chosen k": 0.0302,
+   "test error at chosen k": 0.0468,
+   "models trained per k": 398,
+   "time for 30 values of k (s)": 162.7466
+  },
+  "Wine|5-fold": {
+   "chosen k": 14,
+   "CV error at chosen k": 0.024,
+   "test error at chosen k": 0.037,
+   "models trained per k": 5,
+   "time for 30 values of k (s)": 1.3121
+  },
+  "Wine|10-fold": {
+   "chosen k": 5,
+   "CV error at chosen k": 0.0244,
+   "test error at chosen k": 0.0556,
+   "models trained per k": 10,
+   "time for 30 values of k (s)": 2.5678
+  },
+  "Wine|LOOCV": {
+   "chosen k": 7,
+   "CV error at chosen k": 0.0242,
+   "test error at chosen k": 0.0556,
+   "models trained per k": 124,
+   "time for 30 values of k (s)": 31.1469
+  }
+ },
+ "knn_cv_spread": {
+  "Breast Cancer": {
+   "k": 6.0,
+   "5-fold error, lowest of 20 shuffles": 0.0276,
+   "highest of 20 shuffles": 0.0403,
+   "single folds: lowest": 0.0125,
+   "single folds: highest": 0.038
+  },
+  "Wine": {
+   "k": 14.0,
+   "5-fold error, lowest of 20 shuffles": 0.024,
+   "highest of 20 shuffles": 0.041,
+   "single folds: lowest": 0.0,
+   "single folds: highest": 0.04
+  }
+ },
+ "svm_separability": {
+  "Breast Cancer": {
+   "training accuracy, all features": 1.0,
+   "training accuracy, 2 PCA components": 0.9560632688927944,
+   "support vectors": 29
+  },
+  "Wine": {
+   "training accuracy, all features": 1.0,
+   "training accuracy, 2 PCA components": 0.9719101123595506,
+   "support vectors": 21
+  }
+ },
+ "svm_kernels": {
+  "Breast Cancer|linear": {
+   "5-fold CV accuracy": 0.9774,
+   "test accuracy": 0.9825,
+   "support vectors": 31,
+   "time (s)": 0.0689
+  },
+  "Breast Cancer|polynomial, degree 2": {
+   "5-fold CV accuracy": 0.809,
+   "test accuracy": 0.7836,
+   "support vectors": 213,
+   "time (s)": 0.0849
+  },
+  "Breast Cancer|polynomial, degree 3": {
+   "5-fold CV accuracy": 0.897,
+   "test accuracy": 0.8947,
+   "support vectors": 125,
+   "time (s)": 0.079
+  },
+  "Breast Cancer|RBF": {
+   "5-fold CV accuracy": 0.9723,
+   "test accuracy": 0.9766,
+   "support vectors": 91,
+   "time (s)": 0.0722
+  },
+  "Breast Cancer|sigmoid": {
+   "5-fold CV accuracy": 0.9572,
+   "test accuracy": 0.9357,
+   "support vectors": 57,
+   "time (s)": 0.0671
+  },
+  "Wine|linear": {
+   "5-fold CV accuracy": 0.984,
+   "test accuracy": 0.963,
+   "support vectors": 24,
+   "time (s)": 0.0578
+  },
+  "Wine|polynomial, degree 2": {
+   "5-fold CV accuracy": 0.904,
+   "test accuracy": 0.9074,
+   "support vectors": 84,
+   "time (s)": 0.0528
+  },
+  "Wine|polynomial, degree 3": {
+   "5-fold CV accuracy": 0.9597,
+   "test accuracy": 0.9074,
+   "support vectors": 66,
+   "time (s)": 0.0612
+  },
+  "Wine|RBF": {
+   "5-fold CV accuracy": 0.992,
+   "test accuracy": 0.9815,
+   "support vectors": 57,
+   "time (s)": 0.0624
+  },
+  "Wine|sigmoid": {
+   "5-fold CV accuracy": 0.968,
+   "test accuracy": 0.963,
+   "support vectors": 39,
+   "time (s)": 0.0703
+  }
+ },
+ "svm_best_Breast Cancer": {
+  "svc__C": 10,
+  "svc__gamma": 0.001,
+  "svc__kernel": "rbf"
+ },
+ "svm_best_cv_Breast Cancer": 0.9824,
+ "svm_best_Wine": {
+  "svc__C": 1,
+  "svc__gamma": 0.1,
+  "svc__kernel": "rbf"
+ },
+ "svm_best_cv_Wine": 0.992,
+ "svm_best_per_kernel": {
+  "Breast Cancer|rbf": {
+   "best C": "10.0",
+   "best gamma": "0.001",
+   "degree": "-",
+   "5-fold CV accuracy": "0.9824050632911392"
+  },
+  "Breast Cancer|linear": {
+   "best C": "0.01",
+   "best gamma": "-",
+   "degree": "-",
+   "5-fold CV accuracy": "0.9799050632911392"
+  },
+  "Breast Cancer|poly": {
+   "best C": "100.0",
+   "best gamma": "-",
+   "degree": "3.0",
+   "5-fold CV accuracy": "0.9648734177215189"
+  },
+  "Wine|rbf": {
+   "best C": "1.0",
+   "best gamma": "0.1",
+   "degree": "-",
+   "5-fold CV accuracy": "0.992"
+  },
+  "Wine|linear": {
+   "best C": "0.1",
+   "best gamma": "-",
+   "degree": "-",
+   "5-fold CV accuracy": "0.992"
+  },
+  "Wine|poly": {
+   "best C": "10.0",
+   "best gamma": "-",
+   "degree": "3.0",
+   "5-fold CV accuracy": "0.9756666666666666"
+  }
+ },
+ "svm_test_metrics": {
+  "Breast Cancer": {
+   "accuracy": 0.9708,
+   "precision": 0.9836,
+   "recall": 0.9375,
+   "F1": 0.96,
+   "errors": 5,
+   "test rows": 171,
+   "AUC": 0.9956
+  },
+  "Wine": {
+   "accuracy": 0.9815,
+   "precision": 0.9848,
+   "recall": 0.9778,
+   "F1": 0.9808,
+   "errors": 1,
+   "test rows": 54,
+   "AUC": NaN
+  }
+ },
+ "svm_confusion": {
+  "Breast Cancer": [
+   [
+    60,
+    4
+   ],
+   [
+    1,
+    106
+   ]
+  ],
+  "Wine": [
+   [
+    18,
+    0,
+    0
+   ],
+   [
+    0,
+    21,
+    0
+   ],
+   [
+    0,
+    1,
+    14
+   ]
+  ]
+ },
+ "svm_multiclass": {
+  "SVC (built-in One-vs-One)": {
+   "binary classifiers": 3,
+   "5-fold CV accuracy": 0.992,
+   "test accuracy": 0.9815,
+   "fit time (ms)": 7.8025
+  },
+  "One-vs-One (explicit)": {
+   "binary classifiers": 3,
+   "5-fold CV accuracy": 0.992,
+   "test accuracy": 0.9815,
+   "fit time (ms)": 12.0106
+  },
+  "One-vs-Rest": {
+   "binary classifiers": 3,
+   "5-fold CV accuracy": 0.992,
+   "test accuracy": 0.9815,
+   "fit time (ms)": 14.8457
+  },
+  "LinearSVC (One-vs-Rest, linear)": {
+   "binary classifiers": 3,
+   "5-fold CV accuracy": 0.992,
+   "test accuracy": 0.9815,
+   "fit time (ms)": 7.5465
+  }
+ },
+ "svm_multiclass_settings": {
+  "kernel": "rbf",
+  "C": "1",
+  "gamma": "0.1"
+ },
+ "svm_ovo_ovr_2d": {
+  "One-vs-One": {
+   "binary classifiers": 3,
+   "train accuracy": 0.9758,
+   "test accuracy": 0.963
+  },
+  "One-vs-Rest": {
+   "binary classifiers": 3,
+   "train accuracy": 0.9758,
+   "test accuracy": 0.9444
+  }
+ },
+ "svm_ovo_ovr_2d_agreement": 0.9474
+}
