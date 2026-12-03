@@ -279,6 +279,20 @@ kern_table = pd.DataFrame(kern_rows).set_index(["dataset", "kernel"])
 show("2.3 SVM kernels (C = 1, default gamma, standardised data)", kern_table.round(4))
 RESULTS["svm_kernels"] = {f"{a}|{b}": v for (a, b), v in kern_table.round(4).to_dict(orient="index").items()}
 
+# The slides define the polynomial kernel as (x.y + 1)^d; scikit-learn uses coef0 = 0 by default.
+poly_rows = []
+for name, d in DATASETS.items():
+    cv = StratifiedKFold(5, shuffle=True, random_state=SEED)
+    for deg in (2, 3):
+        for c0 in (0, 1):
+            model = make_pipeline(StandardScaler(), SVC(kernel="poly", degree=deg, coef0=c0))
+            poly_rows.append({"dataset": name, "degree": deg, "coef0": c0,
+                              "5-fold CV accuracy": cross_val_score(model, d["Xtr"], d["ytr"], cv=cv).mean(),
+                              "test accuracy": model.fit(d["Xtr"], d["ytr"]).score(d["Xte"], d["yte"])})
+poly_table = pd.DataFrame(poly_rows).set_index(["dataset", "degree", "coef0"])
+show("2.3 Polynomial kernel without (coef0 = 0) and with (coef0 = 1) the constant term", poly_table.round(4))
+RESULTS["svm_poly_coef0"] = {f"{a}|{b}|{c}": v for (a, b, c), v in poly_table.round(4).to_dict(orient="index").items()}
+
 # %% 2.4 Hyperparameters C and gamma, chosen by 5-fold CV
 CS = [0.01, 0.1, 1, 10, 100, 1000]
 GAMMAS = [0.0001, 0.001, 0.01, 0.1, 1, 10]

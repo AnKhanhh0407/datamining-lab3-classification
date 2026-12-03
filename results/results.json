@@ -667,42 +667,42 @@
    "CV error at chosen k": 0.0251,
    "test error at chosen k": 0.0409,
    "models trained per k": 5,
-   "time for 30 values of k (s)": 2.4349
+   "time for 30 values of k (s)": 2.9
   },
   "Breast Cancer|10-fold": {
    "chosen k": 6,
    "CV error at chosen k": 0.0277,
    "test error at chosen k": 0.0409,
    "models trained per k": 10,
-   "time for 30 values of k (s)": 4.6586
+   "time for 30 values of k (s)": 4.2093
   },
   "Breast Cancer|LOOCV": {
    "chosen k": 3,
    "CV error at chosen k": 0.0302,
    "test error at chosen k": 0.0468,
    "models trained per k": 398,
-   "time for 30 values of k (s)": 162.7466
+   "time for 30 values of k (s)": 181.9907
   },
   "Wine|5-fold": {
    "chosen k": 14,
    "CV error at chosen k": 0.024,
    "test error at chosen k": 0.037,
    "models trained per k": 5,
-   "time for 30 values of k (s)": 1.3121
+   "time for 30 values of k (s)": 1.6278
   },
   "Wine|10-fold": {
    "chosen k": 5,
    "CV error at chosen k": 0.0244,
    "test error at chosen k": 0.0556,
    "models trained per k": 10,
-   "time for 30 values of k (s)": 2.5678
+   "time for 30 values of k (s)": 3.3631
   },
   "Wine|LOOCV": {
    "chosen k": 7,
    "CV error at chosen k": 0.0242,
    "test error at chosen k": 0.0556,
    "models trained per k": 124,
-   "time for 30 values of k (s)": 31.1469
+   "time for 30 values of k (s)": 52036.3025
   }
  },
  "knn_cv_spread": {
@@ -738,61 +738,95 @@
    "5-fold CV accuracy": 0.9774,
    "test accuracy": 0.9825,
    "support vectors": 31,
-   "time (s)": 0.0689
+   "time (s)": 0.0601
   },
   "Breast Cancer|polynomial, degree 2": {
    "5-fold CV accuracy": 0.809,
    "test accuracy": 0.7836,
    "support vectors": 213,
-   "time (s)": 0.0849
+   "time (s)": 0.0866
   },
   "Breast Cancer|polynomial, degree 3": {
    "5-fold CV accuracy": 0.897,
    "test accuracy": 0.8947,
    "support vectors": 125,
-   "time (s)": 0.079
+   "time (s)": 0.0521
   },
   "Breast Cancer|RBF": {
    "5-fold CV accuracy": 0.9723,
    "test accuracy": 0.9766,
    "support vectors": 91,
-   "time (s)": 0.0722
+   "time (s)": 0.045
   },
   "Breast Cancer|sigmoid": {
    "5-fold CV accuracy": 0.9572,
    "test accuracy": 0.9357,
    "support vectors": 57,
-   "time (s)": 0.0671
+   "time (s)": 0.0433
   },
   "Wine|linear": {
    "5-fold CV accuracy": 0.984,
    "test accuracy": 0.963,
    "support vectors": 24,
-   "time (s)": 0.0578
+   "time (s)": 0.0298
   },
   "Wine|polynomial, degree 2": {
    "5-fold CV accuracy": 0.904,
    "test accuracy": 0.9074,
    "support vectors": 84,
-   "time (s)": 0.0528
+   "time (s)": 0.0348
   },
   "Wine|polynomial, degree 3": {
    "5-fold CV accuracy": 0.9597,
    "test accuracy": 0.9074,
    "support vectors": 66,
-   "time (s)": 0.0612
+   "time (s)": 0.0455
   },
   "Wine|RBF": {
    "5-fold CV accuracy": 0.992,
    "test accuracy": 0.9815,
    "support vectors": 57,
-   "time (s)": 0.0624
+   "time (s)": 0.0582
   },
   "Wine|sigmoid": {
    "5-fold CV accuracy": 0.968,
    "test accuracy": 0.963,
    "support vectors": 39,
-   "time (s)": 0.0703
+   "time (s)": 0.0505
+  }
+ },
+ "svm_poly_coef0": {
+  "Breast Cancer|2|0": {
+   "5-fold CV accuracy": 0.809,
+   "test accuracy": 0.7836
+  },
+  "Breast Cancer|2|1": {
+   "5-fold CV accuracy": 0.9748,
+   "test accuracy": 0.9766
+  },
+  "Breast Cancer|3|0": {
+   "5-fold CV accuracy": 0.897,
+   "test accuracy": 0.8947
+  },
+  "Breast Cancer|3|1": {
+   "5-fold CV accuracy": 0.9698,
+   "test accuracy": 0.9883
+  },
+  "Wine|2|0": {
+   "5-fold CV accuracy": 0.904,
+   "test accuracy": 0.9074
+  },
+  "Wine|2|1": {
+   "5-fold CV accuracy": 0.992,
+   "test accuracy": 0.963
+  },
+  "Wine|3|0": {
+   "5-fold CV accuracy": 0.9597,
+   "test accuracy": 0.9074
+  },
+  "Wine|3|1": {
+   "5-fold CV accuracy": 0.9837,
+   "test accuracy": 0.963
   }
  },
  "svm_best_Breast Cancer": {
@@ -899,25 +933,25 @@
    "binary classifiers": 3,
    "5-fold CV accuracy": 0.992,
    "test accuracy": 0.9815,
-   "fit time (ms)": 7.8025
+   "fit time (ms)": 4.6355
   },
   "One-vs-One (explicit)": {
    "binary classifiers": 3,
    "5-fold CV accuracy": 0.992,
    "test accuracy": 0.9815,
-   "fit time (ms)": 12.0106
+   "fit time (ms)": 6.9427
   },
   "One-vs-Rest": {
    "binary classifiers": 3,
    "5-fold CV accuracy": 0.992,
    "test accuracy": 0.9815,
-   "fit time (ms)": 14.8457
+   "fit time (ms)": 11.1899
   },
   "LinearSVC (One-vs-Rest, linear)": {
    "binary classifiers": 3,
    "5-fold CV accuracy": 0.992,
    "test accuracy": 0.9815,
-   "fit time (ms)": 7.5465
+   "fit time (ms)": 11.1728
   }
  },
  "svm_multiclass_settings": {

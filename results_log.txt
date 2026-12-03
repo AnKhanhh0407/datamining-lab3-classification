@@ -41,12 +41,12 @@ PCA and SVD identical on centred data: True
 === 1.6/1.7 Choosing k with 5-fold, 10-fold and leave-one-out CV (standardised data) ===
                        chosen k  CV error at chosen k  test error at chosen k  models trained per k  time for 30 values of k (s)
 dataset       method                                                                                                            
-Breast Cancer 5-fold          6                0.0251                  0.0409                     5                       2.4349
-              10-fold         6                0.0277                  0.0409                    10                       4.6586
-              LOOCV           3                0.0302                  0.0468                   398                     162.7466
-Wine          5-fold         14                0.0240                  0.0370                     5                       1.3121
-              10-fold         5                0.0244                  0.0556                    10                       2.5678
-              LOOCV           7                0.0242                  0.0556                   124                      31.1469
+Breast Cancer 5-fold          6                0.0251                  0.0409                     5                       2.9000
+              10-fold         6                0.0277                  0.0409                    10                       4.2093
+              LOOCV           3                0.0302                  0.0468                   398                     181.9907
+Wine          5-fold         14                0.0240                  0.0370                     5                       1.6278
+              10-fold         5                0.0244                  0.0556                    10                       3.3631
+              LOOCV           7                0.0242                  0.0556                   124                   52036.3025
 
 === 5-fold CV: how much the estimate moves ===
                   k  5-fold error, lowest of 20 shuffles  highest of 20 shuffles  single folds: lowest  single folds: highest
@@ -61,16 +61,28 @@ Wine                                       1.0                             0.971
 === 2.3 SVM kernels (C = 1, default gamma, standardised data) ===
                                     5-fold CV accuracy  test accuracy  support vectors  time (s)
 dataset       kernel                                                                            
-Breast Cancer linear                            0.9774         0.9825               31    0.0689
-              polynomial, degree 2              0.8090         0.7836              213    0.0849
-              polynomial, degree 3              0.8970         0.8947              125    0.0790
-              RBF                               0.9723         0.9766               91    0.0722
-              sigmoid                           0.9572         0.9357               57    0.0671
-Wine          linear                            0.9840         0.9630               24    0.0578
-              polynomial, degree 2              0.9040         0.9074               84    0.0528
-              polynomial, degree 3              0.9597         0.9074               66    0.0612
-              RBF                               0.9920         0.9815               57    0.0624
-              sigmoid                           0.9680         0.9630               39    0.0703
+Breast Cancer linear                            0.9774         0.9825               31    0.0601
+              polynomial, degree 2              0.8090         0.7836              213    0.0866
+              polynomial, degree 3              0.8970         0.8947              125    0.0521
+              RBF                               0.9723         0.9766               91    0.0450
+              sigmoid                           0.9572         0.9357               57    0.0433
+Wine          linear                            0.9840         0.9630               24    0.0298
+              polynomial, degree 2              0.9040         0.9074               84    0.0348
+              polynomial, degree 3              0.9597         0.9074               66    0.0455
+              RBF                               0.9920         0.9815               57    0.0582
+              sigmoid                           0.9680         0.9630               39    0.0505
+
+=== 2.3 Polynomial kernel without (coef0 = 0) and with (coef0 = 1) the constant term ===
+                            5-fold CV accuracy  test accuracy
+dataset       degree coef0                                   
+Breast Cancer 2      0                  0.8090         0.7836
+                     1                  0.9748         0.9766
+              3      0                  0.8970         0.8947
+                     1                  0.9698         0.9883
+Wine          2      0                  0.9040         0.9074
+                     1                  0.9920         0.9630
+              3      0                  0.9597         0.9074
+                     1                  0.9837         0.9630
 
 === 2.4 Breast Cancer: RBF grid, 5-fold CV accuracy (rows C, columns gamma) ===
 param_svc__gamma  0.0001   0.0010   0.0100   0.1000   1.0000   10.0000
@@ -135,10 +147,10 @@ Wine             0.9815     0.9848  0.9778  0.9808       1         54     NaN
 === 2.6 Wine: multi-class strategies (SVM settings {'kernel': 'rbf', 'C': 1, 'gamma': 0.1}) ===
                                  binary classifiers  5-fold CV accuracy  test accuracy  fit time (ms)
 strategy                                                                                             
-SVC (built-in One-vs-One)                         3               0.992         0.9815         7.8025
-One-vs-One (explicit)                             3               0.992         0.9815        12.0106
-One-vs-Rest                                       3               0.992         0.9815        14.8457
-LinearSVC (One-vs-Rest, linear)                   3               0.992         0.9815         7.5465
+SVC (built-in One-vs-One)                         3               0.992         0.9815         4.6355
+One-vs-One (explicit)                             3               0.992         0.9815         6.9427
+One-vs-Rest                                       3               0.992         0.9815        11.1899
+LinearSVC (One-vs-Rest, linear)                   3               0.992         0.9815        11.1728
 
 === 2.6 Wine in 2D, linear SVM with C = 0.01 (share of the plane where both agree: 94.7%) ===
              binary classifiers  train accuracy  test accuracy

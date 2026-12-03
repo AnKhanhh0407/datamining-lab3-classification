@@ -13,6 +13,7 @@ K-Nearest Neighbours (KNN) and Support Vector Machines (SVM) on two labelled dat
 PCA and SVD before KNN, choosing k with 5-fold and 10-fold cross-validation, and leave-one-out cross-validation.
 
 **Part 2, SVM:** data visualisation and a linear-separability check, linear / polynomial / RBF / sigmoid kernels,
+the polynomial kernel with and without the constant term used in the lecture slides (`coef0 = 0` and `coef0 = 1`),
 a grid search over C and gamma, test-set evaluation (confusion matrix, precision, recall, F1, ROC and AUC),
 and One-vs-One versus One-vs-Rest on the 3-class Wine data.
 
