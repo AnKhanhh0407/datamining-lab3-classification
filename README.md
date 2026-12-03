@@ -21,7 +21,6 @@ and One-vs-One versus One-vs-Rest on the 3-class Wine data.
 | File | Content |
 |---|---|
 | `TD3_Classification.py` | all the code |
-| `TD3_Classification_report.docx` | the report |
 | `data/` | both datasets as CSV |
 | `figures/` | all figures used in the report |
 | `results/`, `results_log.txt` | the numbers from the last run |

@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 ~$*.docx
+
+# reports are kept locally, not on GitHub
+TD3_Classification_report*.docx
